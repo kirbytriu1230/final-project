@@ -1,4 +1,4 @@
-/* main.c 終極密碼大挑戰 主程式 */
+/* main.c 猜密碼 主程式 */
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>

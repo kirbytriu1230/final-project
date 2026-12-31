@@ -9,7 +9,7 @@ void uiInit(void)
 {
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);
-    SetConsoleTitleA("Ultimate Password");
+    SetConsoleTitleA("Guess Password");
     setvbuf(stdout, NULL, _IONBF, 0);
 }
 
@@ -29,7 +29,7 @@ void showTitle(void)
 {
     setColor(CYAN);
     printf("==============================\n");
-    printf("       終極密碼大挑戰\n");
+    printf("            猜密碼\n");
     printf("==============================\n");
     setColor(WHITE);
 }
@@ -51,7 +51,7 @@ void soundWrong(void)
 /* 跳出視窗問要不要離開，按「是」回傳 1 */
 int askExit(void)
 {
-    int r = MessageBoxW(NULL, L"確定要離開遊戲嗎？", L"終極密碼大挑戰",
+    int r = MessageBoxW(NULL, L"確定要離開遊戲嗎？", L"猜密碼",
         MB_YESNO | MB_ICONQUESTION);
     return r == IDYES;
 }
