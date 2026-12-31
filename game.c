@@ -62,7 +62,6 @@ int playGame(int max, int *tries)
             setColor(YELLOW);
             printf("太小了！\n");
             setColor(WHITE);
-            soundWrong();
         }
         else if (guess > answer)
         {
@@ -70,14 +69,12 @@ int playGame(int max, int *tries)
             setColor(YELLOW);
             printf("太大了！\n");
             setColor(WHITE);
-            soundWrong();
         }
     } while (guess != answer);
 
     setColor(GREEN);
     printf("\n答對了！答案是 %d，你猜了 %d 次\n", answer, *tries);
     setColor(WHITE);
-    soundRight();
 
     return answer;
 }
