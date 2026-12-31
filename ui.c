@@ -38,6 +38,6 @@ void showTitle(void)
 int askExit(void)
 {
     int r = MessageBoxW(NULL, L"確定要離開遊戲嗎？", L"猜密碼",
-        MB_YESNO | MB_ICONQUESTION);
+        MB_YESNO | MB_ICONQUESTION | MB_DEFBUTTON2);
     return r == IDYES;
 }
