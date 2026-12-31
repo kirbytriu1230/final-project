@@ -1,4 +1,4 @@
-/* ui.h 畫面和音效（Win32 API） */
+/* ui.h 畫面（Win32 API） */
 #ifndef UI_H
 #define UI_H
 
@@ -13,8 +13,6 @@ void uiInit(void);
 void setColor(int color);
 void clearScreen(void);
 void showTitle(void);
-void soundRight(void);
-void soundWrong(void);
 int askExit(void);
 
 #endif
